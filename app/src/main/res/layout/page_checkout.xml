@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="#FFFFFF" tools:context=".OrdersActivity" tools:theme="@style/Theme.MyApplication">
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Cash on Delivery. Review your delivery details and final total." />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" android:tag="ui_field" android:visibility="gone" tools:visibility="visible">
+        <TextView style="@style/Ecomp.FieldLabel" android:tag="form_label" tools:text="Recipient name" />
+        <EditText style="@style/Ecomp.Input" android:inputType="text" android:tag="form_input" tools:hint="Recipient name" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" android:tag="ui_field" android:visibility="gone" tools:visibility="visible">
+        <TextView style="@style/Ecomp.FieldLabel" android:tag="form_label" tools:text="Phone number" />
+        <EditText style="@style/Ecomp.Input" android:inputType="text" android:tag="form_input" tools:hint="Phone number" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" android:tag="ui_field" android:visibility="gone" tools:visibility="visible">
+        <TextView style="@style/Ecomp.FieldLabel" android:tag="form_label" tools:text="City / municipality" />
+        <EditText style="@style/Ecomp.Input" android:inputType="text" android:tag="form_input" tools:hint="City / municipality" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" android:tag="ui_field" android:visibility="gone" tools:visibility="visible">
+        <TextView style="@style/Ecomp.FieldLabel" android:tag="form_label" tools:text="House/unit, street, barangay, city and postal code" />
+        <EditText style="@style/Ecomp.Input" android:inputType="text" android:tag="form_input" tools:hint="House/unit, street, barangay, city and postal code" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" android:tag="ui_field" android:visibility="gone" tools:visibility="visible">
+        <TextView style="@style/Ecomp.FieldLabel" android:tag="form_label" tools:text="Voucher code (optional)" />
+        <EditText style="@style/Ecomp.Input" android:inputType="text" android:tag="form_input" tools:hint="Voucher code (optional)" />
+    </LinearLayout>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Delivery fee: &#x20b1;125.00" />
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Store policy" />
+    <com.google.android.material.button.MaterialButton style="@style/Ecomp.Action" android:tag="ui_action" android:visibility="gone" tools:visibility="visible" tools:text="Review COD order" />
+</LinearLayout>

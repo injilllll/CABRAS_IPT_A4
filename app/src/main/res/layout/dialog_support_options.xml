@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_dialog" tools:context=".HelpActivity">
+    <TextView android:id="@+id/dialogTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#123272" android:textSize="22sp" android:textStyle="bold" tools:text="Contact support"/>
+    <ListView android:id="@+id/dialogChoices" android:layout_width="match_parent" android:layout_height="120dp" tools:listitem="@layout/item_choice" tools:itemCount="2"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/dialogNegative" style="@style/Ecomp.Action" android:text="Close"/>
+</LinearLayout>

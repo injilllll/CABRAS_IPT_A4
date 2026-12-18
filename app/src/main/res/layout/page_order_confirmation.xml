@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="#FFFFFF" tools:context=".OrdersActivity" tools:theme="@style/Theme.MyApplication">
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Your order has been received. Order number and status appear here."/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Cash on Delivery. Delivery fee: &#x20b1;125.00. Total due on delivery."/>
+    <com.google.android.material.button.MaterialButton style="@style/Ecomp.Action" android:tag="ui_action" android:visibility="gone" tools:visibility="visible" tools:text="View order"/>
+    <com.google.android.material.button.MaterialButton style="@style/Ecomp.Action" android:tag="ui_action" android:visibility="gone" tools:visibility="visible" tools:text="My Orders"/>
+    <com.google.android.material.button.MaterialButton style="@style/Ecomp.Action" android:tag="ui_action" android:visibility="gone" tools:visibility="visible" tools:text="Continue shopping"/>
+</LinearLayout>

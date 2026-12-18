@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_dialog" tools:context=".StoreActivity">
+    <TextView android:id="@+id/dialogTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#123272" android:textStyle="bold" android:textSize="22sp" tools:text="Permanently delete your account?"/>
+    <TextView android:id="@+id/dialogMessage" style="@style/Ecomp.Paragraph" tools:text="Your account and personal delivery information will be removed. You cannot undo this."/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/dialogNegative" style="@style/Ecomp.Action" android:text="Cancel" app:backgroundTint="#E9F2F9" android:textColor="#123272"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/dialogPositive" style="@style/Ecomp.Action" android:text="Delete account"/>
+</LinearLayout>

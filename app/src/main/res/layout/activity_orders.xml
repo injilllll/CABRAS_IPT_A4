@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/screenRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#AEF0F8" tools:context=".OrdersActivity">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingTop="12dp" android:paddingBottom="12dp" android:background="@drawable/bg_hero_gradient">
+        <com.google.android.material.button.MaterialButton android:id="@+id/screenBack" android:layout_width="52dp" android:layout_height="52dp" android:text="" app:icon="@drawable/ic_arrow_back" app:iconTint="#FFFFFF" app:iconPadding="0dp" app:iconGravity="textStart" android:contentDescription="Go back" android:textSize="26sp" android:minWidth="0dp" />
+        <TextView android:id="@+id/screenTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textSize="22sp" android:textStyle="bold" android:textColor="#FFFFFF" tools:text="Checkout"/>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="20dp" android:paddingBottom="24dp">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="2dp" app:cardBackgroundColor="#FFFFFF">
+                <FrameLayout android:id="@+id/screenContent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include layout="@layout/page_checkout"/>
+                </FrameLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

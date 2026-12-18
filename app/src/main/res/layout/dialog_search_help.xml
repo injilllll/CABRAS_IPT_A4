@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_dialog" tools:context=".HelpActivity">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Search help" android:textColor="#123272" android:textSize="22sp" android:textStyle="bold"/>
+    <SearchView android:id="@+id/helpSearchInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:iconifiedByDefault="false" android:queryHint="Search help topics"/>
+    <ListView android:id="@+id/helpSearchResults" android:layout_width="match_parent" android:layout_height="320dp" tools:listitem="@layout/item_choice" tools:itemCount="4"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/dialogNegative" style="@style/Ecomp.Action" android:text="Close"/>
+</LinearLayout>

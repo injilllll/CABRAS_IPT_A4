@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="#FFFFFF" tools:context=".StoreActivity" tools:theme="@style/Theme.MyApplication">
+    <LinearLayout android:id="@+id/bagItems" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:tag="ui_bagItems" android:visibility="gone" tools:visibility="visible">
+        <include layout="@layout/item_bag_product"/>
+    </LinearLayout>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Subtotal"/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Delivery fees and voucher discounts are confirmed at checkout."/>
+    <com.google.android.material.button.MaterialButton style="@style/Ecomp.Action" android:tag="ui_action" android:visibility="gone" tools:visibility="visible" tools:text="Checkout - Cash on Delivery"/>
+    <com.google.android.material.button.MaterialButton style="@style/Ecomp.Action" android:tag="ui_action" android:visibility="gone" tools:visibility="visible" tools:text="Browse products"/>
+</LinearLayout>

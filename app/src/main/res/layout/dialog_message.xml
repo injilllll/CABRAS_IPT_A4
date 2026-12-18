@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:background="@drawable/bg_dialog" tools:context=".StoreActivity">
+    <TextView android:id="@+id/dialogTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#123272" android:textStyle="bold" android:textSize="22sp" tools:text="Account"/>
+    <TextView android:id="@+id/dialogMessage" style="@style/Ecomp.Paragraph" tools:text="Account information has been refreshed."/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/dialogPositive" style="@style/Ecomp.Action" android:text="OK"/>
+</LinearLayout>

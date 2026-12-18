@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Ecomp</string>
+    <string name="welcome_back">Welcome to Ecomp!</string>
+    <string name="search_hint">Browse computer parts</string>
+    <string name="nav_account">Account</string>
+    <string name="nav_discounts">Discounts</string>
+    <string name="nav_support">Support</string>
+    <string name="products_title">Featured Products</string>
+    <string name="password_visibility_toggle">Show or hide password</string>
+    <string name="profile_name">Guest</string>
+    <string name="profile_email">Sign in to your account</string>
+</resources>

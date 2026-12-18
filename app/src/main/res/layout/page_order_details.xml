@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="#FFFFFF" tools:context=".OrdersActivity" tools:theme="@style/Theme.MyApplication">
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Order number / status / placed date"/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Purchased items and quantities"/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Subtotal / discount / delivery fee / total"/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Delivery details"/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Store policy for this order"/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Cash on Delivery - payment status"/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Order updates"/>
+    <TextView style="@style/Ecomp.Paragraph" android:tag="ui_paragraph" android:visibility="gone" tools:visibility="visible" tools:text="Date - status"/>
+    <com.google.android.material.button.MaterialButton style="@style/Ecomp.Action" android:tag="ui_action" android:visibility="gone" tools:visibility="visible" tools:text="Cancel order"/>
+    <com.google.android.material.button.MaterialButton style="@style/Ecomp.Action" android:tag="ui_action" android:visibility="gone" tools:visibility="visible" tools:text="Refresh order"/>
+</LinearLayout>
